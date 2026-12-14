@@ -1,0 +1,8 @@
+# - Deze bestand zorgt ervoor welke items er niet hoeven verwerkt te worden door GIT
+
+# - Bestanden:
+klad.md
+*.log
+
+# - Mappen:
+# - Voorlopig nog niets!
